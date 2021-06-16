@@ -1,4 +1,4 @@
-Hosting a lobby requires the host to do some additional setup on their network before clients will be able to connect. As Golf Together communicates over the internet, you'll need to perform port forwarding on your router, as well as either adding an inbound rule to your firewall to allow connections from Golf Together or (not recommended) disabling your firewall. This guide will walk you through all of those steps.
+Hosting a lobby requires the host to do some additional setup on their network before clients will be able to connect. As Golf Together communicates over the internet, you'll need to perform port forwarding on your router, as well as either adding an inbound rule to your firewall to allow connections from Golf Together or (not recommended) disabling your firewall. This guide will walk you through all of those steps. It should only take a few minutes of your time.
 
 ### **1) Port forwarding on your router**
 

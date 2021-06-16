@@ -1,11 +1,13 @@
 Hosting a lobby requires the host to do some additional setup on their network before clients will be able to connect. As Golf Together communicates over the internet, you'll need to perform port forwarding on your router, as well as either adding an inbound rule to your firewall to allow connections from Golf Together or (not recommended) disabling your firewall. This guide will walk you through all of those steps.
 
-1) Port forwarding on your router
+**1) Port forwarding on your router**
+
 You'll need to login to your router (typically 192.168.1.1 or 192.168.0.1 for the address). Once you are logged in, you'll have to find the Port Forwarding section, which might be hidden under a tab called "Advanced" or some such. 
 
 You'll need to add a custom rule to this port forwarding table. I chose to call the rule "Golf Together" so I could remember what it was used for. For the "device IP", you'll need to put your local IP address. This can be found by opening a command prompt in Windows and typing "ipconfig". The address you see next to IPv4 address is your local IP. For the external and internal ports, choose the port number you plan to host your server on (Golf Together defaults this port to 33000, but you can choose any port you want). Finally, for protocol, you can choose "Any" if it's an option, otherwise choose "TCP". Finally, make sure to Enable the rule before logging out of your router.
 
-2) Adding an inbound rule to Windows Defender firewall
+**2) Adding an inbound rule to Windows Defender firewall**
+
 This part is not needed if you disabled a firewall (but you should probably be using a firewall to keep your computer secure).
 
 Now that you've forwarded a port, you have to tell your firewall to allow connections on the port we just forwarded. 

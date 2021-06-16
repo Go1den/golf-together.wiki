@@ -10,15 +10,23 @@ You'll need to add a custom rule to this port forwarding table. I chose to call 
 
 This part is not needed if you disabled a firewall (but you should probably be using a firewall to keep your computer secure).
 
-Now that you've forwarded a port, you have to tell your firewall to allow connections on the port we just forwarded. 
+Now that you've forwarded a port, you have to tell your firewall to allow connections on the port we just forwarded.
+ 
 From the Windows start menu, search for Windows Defender Firewall. Open that, and right click "Inbound Rules" on the left, and select "New Rule..."
+
 Select "Program" and click Next.
+
 Select "This program path" and browse to the location of golftogether.exe
+
 Select "Allow the connection" and click Next
+
 Make sure all the checkboxes are checked for Domain, Private, and Public, then click Next
+
 Name the rule "Golf Together" so you can remember what it is for later on in case you want to remove it, then click Next
+
 You should now see your rule in the list of Inbound Rules!
 
 If you did the above two steps correctly, now you should be able to host a lobby and have people join your game.
+
 For clients to be able to connect, they'll need to know your PUBLIC IP, and the port number you are hosting on. To find your public IP, go to a site like whatismyip.com
 
